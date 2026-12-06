@@ -1,0 +1,35 @@
+SNAPSHARE: HOW TO RUN IT ON YOUR COMPUTER
+=========================================
+
+1. Install Node.js (one time only)
+   Go to https://nodejs.org/en/download , download the "LTS" version and install it
+   with the default options. You need version 22.13 or newer.
+
+2. Unzip this folder
+   Right-click the zip and choose "Extract All" (Windows) or double-click it (Mac).
+   Open the extracted folder. You should see package.json, start-windows.bat and
+   start-mac.command in it.
+
+3. Start the app
+   Windows: double-click start-windows.bat
+   Mac:     right-click start-mac.command, choose Open, then Open again
+            (Mac asks this the first time because the file came from the internet)
+
+   The first time, it installs what it needs (about a minute). It then asks you to
+   choose an admin password and opens http://localhost:3000/admin in your browser.
+
+4. Use it
+   Sign in with the password you chose, create an event and click "Open guest page".
+
+5. Stop it
+   Close the black window (or press Ctrl + C in it).
+   Your events and photos are kept in the "data" folder for next time.
+
+Starting it by hand instead (any computer):
+   Open a terminal in this folder (the one with package.json) and run:
+     npm install
+     Windows PowerShell:  $env:ADMIN_PASSWORD="your-password"; npm start
+     Mac / Linux:         ADMIN_PASSWORD=your-password npm start
+
+If you see "package.json is missing": the terminal is in the wrong folder.
+Go into the folder that contains package.json and try again.
